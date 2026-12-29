@@ -8,7 +8,7 @@ const locations = [
     streetAddress: "201 Clinite Grove Blvd Ste 110",
     cityLine: "Temple, TX 76502",
     phone: "(254) 306-3935",
-    hours: "Mon–Fri 9:00 AM – 6:00 PM",
+    hours: "Mon–Fri 8:00 AM – 6:00 PM",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=201+Clinite+Grove+Blvd+Ste+110%2C+Temple%2C+TX+76502",
   },
@@ -17,7 +17,7 @@ const locations = [
     streetAddress: "3837 S Padre Island Dr",
     cityLine: "Corpus Christi, TX 78415",
     phone: "(361) 245-3530",
-    hours: "Mon–Fri 9:00 AM – 6:00 PM",
+    hours: "Mon–Fri 8:00 AM – 6:00 PM",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=3837+S+Padre+Island+Dr%2C+Corpus+Christi%2C+TX+78415",
   },
